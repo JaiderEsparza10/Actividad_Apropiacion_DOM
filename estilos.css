@@ -1,0 +1,17 @@
+p{
+    color: red;
+    font-size: 14px;
+}
+
+.parrafo{
+    color: blue;
+    font-size: 18px;
+}
+
+.bg{
+    background-color: yellow;
+}
+
+form .error{
+    border: 2px solid red;
+}

@@ -1,0 +1,76 @@
+body{
+    background-color: rgb(232, 232, 232);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    height: 25vh;
+    width: 500px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px;
+    margin: 10px 10px;
+    border: 0.5px solid black;
+    background-color: rgb(186, 186, 186);
+    border-radius: 10px;
+    box-shadow: 8px 4px 3px 0.2px rgb(153, 153, 153);
+}
+
+form .error{
+    border: 2px solid red;
+}
+
+#input-nombre{
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#input-cuerpo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#boton{
+    padding: 10px;
+    border-radius: 5px;
+    width: 20%;
+    border: 2px solid rgb(96, 96, 96);
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+input{
+    padding: 20px;
+    border-radius: 3px;
+    width: 200px;
+}
+
+textarea{
+    padding: 30px;
+
+}
+
+#input-nombre label{
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+#input-cuerpo label{
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+#boton:hover{
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    border: 2px solid black
+}
